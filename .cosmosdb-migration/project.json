@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "name": "azure-sdk-for-python",
+  "sourceCode": "parent",
+  "sessionId": "6d0e1a3c-4b44-47c6-8c9d-d5eaf5df39f5",
+  "runCounts": {},
+  "execution": {
+    "version": 1,
+    "runId": "e5fa25cc-47d1-4a52-9c58-225f016b9de0",
+    "phase": "preflight",
+    "step": "application-details",
+    "activity": "complete",
+    "startedAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "detail": "Application-details step completed; complete preflight readiness is blocked because schema and workload artifacts are absent."
+  },
+  "phases": {
+    "discovery": {
+      "preflightStatus": "in-progress",
+      "status": "not-started",
+      "applicationAnalysis": {
+        "projectName": "azure-sdk-for-python",
+        "projectType": "SDK monorepo",
+        "language": "Python",
+        "databaseType": "Unknown",
+        "databaseAccess": "Unknown",
+        "frameworks": [],
+        "completedAt": "2026-12-27T00:00:00.000Z"
+      }
+    }
+  }
+}
